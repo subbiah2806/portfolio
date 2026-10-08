@@ -1,5 +1,6 @@
 import { resumeData } from '../../data/resume';
-import { MapPin, Mail, Phone, Download, FileText } from 'lucide-react';
+import { useState } from 'react';
+import { MapPin, Mail, Phone, Download, FileText, Copy, Check } from 'lucide-react';
 import { Badge } from '@allsetlabs/forge/components/ui/badge';
 import { Button } from '@allsetlabs/forge/components/ui/button';
 import {
@@ -9,9 +10,25 @@ import {
   DropdownMenuTrigger,
 } from '@allsetlabs/forge/components/ui/dropdown-menu';
 import { downloadResume, type ResumeFormat } from '@allsetlabs/forge/lib/generateResume/index';
-import { fetchResumeData } from '../../utils';
+import { fetchResumeData, formatResumeAsText } from '../../utils';
+
+const COPY_FEEDBACK_MS = 2000;
 
 export function Hero(): JSX.Element {
+  const [isCopied, setIsCopied] = useState(false);
+
+  const handleCopyResumeText = async (): Promise<void> => {
+    try {
+      const data = await fetchResumeData();
+      await navigator.clipboard.writeText(formatResumeAsText(data));
+      setIsCopied(true);
+      setTimeout(() => setIsCopied(false), COPY_FEEDBACK_MS);
+    } catch (error) {
+      console.error('Failed to copy resume:', error);
+      alert('Failed to copy resume. Please try again.');
+    }
+  };
+
   const handleDownloadResume = async (format: ResumeFormat): Promise<void> => {
     try {
       const data = await fetchResumeData();
@@ -33,7 +50,7 @@ export function Hero(): JSX.Element {
         </h1>
 
         <p className="animate-slide-up text-card-foreground mb-4 text-xl font-semibold md:text-2xl">
-          Lead Software Developer
+          Software Developer
         </p>
 
         <p className="animate-slide-up text-muted-foreground mx-auto mb-8 max-w-3xl text-lg leading-relaxed">
@@ -77,6 +94,10 @@ export function Hero(): JSX.Element {
               <DropdownMenuItem onClick={() => handleDownloadResume('pdf')}>
                 <Download className="mr-2 h-4 w-4" />
                 Download as PDF
+              </DropdownMenuItem>
+              <DropdownMenuItem onClick={handleCopyResumeText}>
+                {isCopied ? <Check className="mr-2 h-4 w-4" /> : <Copy className="mr-2 h-4 w-4" />}
+                {isCopied ? 'Copied!' : 'Copy as Text'}
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>

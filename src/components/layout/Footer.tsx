@@ -38,7 +38,7 @@ export const Footer = (): JSX.Element => {
           <div>
             <h3 className="text-foreground mb-4 text-xl font-bold">Subbiah C.</h3>
             <p className="text-muted-foreground text-sm">
-              Lead Software Developer specializing in React, TypeScript, and modern web
+              Software Developer specializing in React, TypeScript, and modern web
               technologies.
             </p>
           </div>

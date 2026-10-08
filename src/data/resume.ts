@@ -20,7 +20,7 @@ export const resumeData: ResumeData = {
   workVisa: 'H1b (I140 Approved)',
 
   summary:
-    'Lead Software Developer with 8+ years of experience building web applications for enterprise platforms. Specialize in React, Vue, and TypeScript, with deep expertise in Redux state management, AI tooling integration, and internal developer platform engineering. Most recently built RAG-powered MCP knowledge infrastructure and Backstage service catalogs at Fidelity Investments. Consistently delivered scalable, performant solutions serving enterprise teams.',
+    'Software Developer with 8+ years of experience building web applications for enterprise platforms. Specialize in React, Vue, and TypeScript, with deep expertise in Redux state management, AI tooling integration, and internal developer platform engineering. Most recently built RAG-powered MCP knowledge infrastructure and Backstage service catalogs at Fidelity Investments. Consistently delivered scalable, performant solutions serving enterprise teams.',
 
   skills: {
     frontend: ['React 18', 'Vue 3', 'TypeScript', 'Next.js', 'Redux', 'React Query', 'TanStack'],
@@ -49,12 +49,12 @@ export const resumeData: ResumeData = {
 
   experience: [
     {
-      title: 'Software Developer',
-      company: 'Kforce (Fidelity Investments)',
+      title: 'Software Developer (Contract)',
+      company: 'Fidelity Investments',
       location: 'Westlake, TX',
-      period: 'Nov 2025 – Present',
+      period: 'Dec 2025 – Present',
       description:
-        'Placed at Fidelity Investments via Kforce staffing, developing internal developer tooling and enterprise AI infrastructure. Built service catalog integrations and a RAG-powered knowledge platform connecting internal Fidelity documentation to AI tools across the organization.',
+        'Contract role at Fidelity Investments (via Kforce), developing internal developer tooling and enterprise AI infrastructure. Built service catalog integrations and a RAG-powered knowledge platform connecting internal Fidelity documentation to AI tools across the organization.',
       achievements: [
         'Developed and maintained Hugo-based static websites for internal developer documentation portals, enabling teams across Fidelity to publish and consume standardized tooling guides.',
         'Built and enhanced Backstage, Fidelity\'s internal developer portal, integrating SonarQube, Jenkins, and dependency scanning to create a unified service catalog — giving engineers a single pane of glass for ticket tracking, API inventory, on-call ownership, and application health across all enterprise systems.',
@@ -67,7 +67,7 @@ export const resumeData: ResumeData = {
       title: 'Lead Software Developer',
       company: 'Praetorian',
       location: 'Remote',
-      period: 'Sep 2023 – Oct 2025',
+      period: 'Sep 2023 – Nov 2025',
       description:
         "Praetorian Security is a leading offensive cybersecurity company that helps organizations identify and mitigate security risks. I am responsible for developing and maintaining the company's web applications and tools.",
       achievements: [

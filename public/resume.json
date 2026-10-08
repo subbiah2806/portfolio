@@ -7,16 +7,18 @@
   "website": "https://subbiah2806.github.io/portfolio",
   "linkedin": "https://www.linkedin.com/in/subbiah-c-31b339184/",
   "visaStatus": "H1B (I140 approved)",
-  "preferredLocations": ["Dallas, TX"],
+  "preferredLocations": [
+    "Dallas, TX"
+  ],
   "openToRemote": true,
   "experience": [
     {
-      "company": "Kforce",
+      "company": "Fidelity Investments",
       "location": "Westlake, TX",
-      "position": "Software Developer",
-      "startDate": "2025-11",
+      "position": "Software Developer (Contract)",
+      "startDate": "2025-12",
       "endDate": "present",
-      "companyDescription": "Kforce is a technology and finance staffing firm. Placed as Software Developer at Fidelity Investments, one of the world's largest financial services companies, building internal developer tooling and enterprise AI infrastructure.",
+      "companyDescription": "Fidelity Investments is one of the world's largest financial services companies. Contract role (via Kforce) building internal developer tooling and enterprise AI infrastructure.",
       "achievements": [
         "Developed and maintained Hugo-based static websites for internal developer documentation portals, enabling teams across Fidelity to publish and consume standardized tooling guides.",
         "Built and enhanced Backstage, Fidelity's internal developer portal, integrating SonarQube, Jenkins, and dependency scanning to create a unified service catalog — giving engineers a single pane of glass for ticket tracking, API inventory, on-call ownership, and application health across all enterprise systems.",
@@ -30,7 +32,7 @@
       "location": "Remote",
       "position": "Lead Software Developer",
       "startDate": "2023-09",
-      "endDate": "2025-10",
+      "endDate": "2025-11",
       "achievements": [
         "Architected multi-agent AI system with specialized agents for React, Tailwind, Go, AWS, code review, code analysis, and security scanning; created Claude Code orchestration commands for intelligent agent routing",
         "Conducted daily code reviews with offshore development team, establishing React best practices and design patterns that improved code quality",
@@ -129,7 +131,13 @@
       "Custom Component Libraries",
       "Storybook"
     ],
-    "Styling": ["Tailwind CSS", "CSS-in-JS", "Responsive Design", "Design Systems", "Material UI"],
+    "Styling": [
+      "Tailwind CSS",
+      "CSS-in-JS",
+      "Responsive Design",
+      "Design Systems",
+      "Material UI"
+    ],
     "Backend": [
       "Go",
       "Node.js",
@@ -168,5 +176,5 @@
       "endDate": "2015-08"
     }
   ],
-  "summary": "Lead Software Developer with 8+ years of experience building web applications for enterprise platforms. Specialize in React, Vue, and TypeScript, with deep expertise in Redux state management, AI tooling integration, and internal developer platform engineering. Most recently built RAG-powered MCP knowledge infrastructure and Backstage service catalogs at Fidelity Investments. Consistently delivered scalable, performant solutions serving enterprise teams."
+  "summary": "Software Developer with 8+ years of experience building web applications for enterprise platforms. Specialize in React, Vue, and TypeScript, with deep expertise in Redux state management, AI tooling integration, and internal developer platform engineering. Most recently built RAG-powered MCP knowledge infrastructure and Backstage service catalogs at Fidelity Investments. Consistently delivered scalable, performant solutions serving enterprise teams."
 }

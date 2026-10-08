@@ -277,7 +277,7 @@ export const Contact = (): JSX.Element => {
             <div className="border-primary/30 bg-primary/10 mt-8 rounded-lg border p-6">
               <h3 className="text-primary-foreground mb-2 font-semibold">Currently Available</h3>
               <p className="text-muted-foreground text-sm">
-                I&rsquo;m actively seeking new opportunities as a Lead Software Developer. Available
+                I&rsquo;m actively seeking new opportunities as a Software Developer. Available
                 for full-time positions and consulting projects.
               </p>
               <div className="text-muted-foreground mt-4 flex items-center gap-2 text-xs">
